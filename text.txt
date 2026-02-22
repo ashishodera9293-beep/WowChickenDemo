@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wow Chicken Bexhill</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Roboto',sans-serif;}
+  body{background:#fff;color:#333;}
+  header{position:fixed;width:100%;top:0;background:#ff3c3c;color:#fff;padding:15px 0;z-index:100;}
+  nav{display:flex;justify-content:center;gap:20px;}
+  nav a{color:#fff;text-decoration:none;font-weight:bold;}
+  nav a:hover{text-decoration:underline;}
+  section{padding:100px 20px 60px;max-width:1200px;margin:auto;}
+  h2{color:#ff3c3c;margin-bottom:20px;text-align:center;}
+  
+  /* Hero Slider */
+  .hero{position:relative;display:flex;justify-content:center;align-items:center;height:90vh;text-align:center;color:#fff;overflow:hidden;}
+  .hero-slide{position:absolute;width:100%;height:100%;background-size:cover;background-position:center;transition:opacity 1s;}
+  .hero-slide.hidden{opacity:0;pointer-events:none;}
+  .hero-content{position:relative;z-index:2;}
+  .hero h1{font-size:3rem;text-shadow:2px 2px 5px #000;margin-bottom:15px;}
+  .hero p{font-size:1.2rem;text-shadow:1px 1px 3px #000;margin-bottom:20px;}
+  .hero button{padding:15px 30px;font-size:1.2rem;border:none;background:#fff;color:#ff3c3c;font-weight:bold;cursor:pointer;border-radius:5px;}
+  .hero button:hover{background:#ffe6e6;}
+  
+  /* Menu Cards */
+  .menu{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+  .card{background:#fff5f5;border-radius:10px;padding:20px;width:250px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+  .card img{width:100%;border-radius:10px;margin-bottom:10px;}
+  .card h3{color:#ff3c3c;margin-bottom:10px;}
+  .card p{color:#555;}
+  
+  /* Testimonials */
+  .testimonials{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+  .testimonial{background:#fff5f5;padding:20px;border-radius:10px;width:250px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+  .testimonial p{font-style:italic;color:#555;margin-bottom:10px;}
+  .testimonial h4{color:#ff3c3c;}
+  
+  /* Contact Form */
+  .contact-form{max-width:500px;margin:auto;display:flex;flex-direction:column;gap:10px;}
+  .contact-form input,.contact-form textarea{padding:10px;border:1px solid #ccc;border-radius:5px;}
+  .contact-form button{padding:12px;background:#ff3c3c;color:#fff;border:none;cursor:pointer;border-radius:5px;font-weight:bold;}
+  .contact-form button:hover{background:#e63939;}
+  
+  /* Footer */
+  footer{background:#333;color:#fff;text-align:center;padding:20px;}
+  
+  /* Responsive */
+  @media(max-width:768px){
+    .menu,.testimonials{flex-direction:column;align-items:center;}
+    .hero h1{font-size:2rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero Slider -->
+<section id="hero" class="hero">
+  <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');"></div>
+  <div class="hero-slide hidden" style="background-image:url('https://images.unsplash.com/photo-1555992336-03a23c7aef46');"></div>
+  <div class="hero-content">
+    <h1>Welcome to Wow Chicken Bexhill</h1>
+    <p>Freshly prepared, bold-flavored chicken for dine-in, takeaway & delivery!</p>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Order Now</button>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">Wow Chicken Bexhill is a local favorite, serving crispy, flavorful chicken made fresh daily. Fast, friendly service for families and food lovers alike.</p>
+</section>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <div class="menu">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908177525-c4de0d08f1ec" alt="Crispy Chicken Bucket">
+      <h3>Crispy Chicken Bucket</h3>
+      <p>Served with fries & signature sauces – £12.99</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196034453-cf2dc9a2df15" alt="Spicy Wings">
+      <h3>Spicy Wings</h3>
+      <p>6 pieces of fiery chicken wings – £6.99</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1620212425514-adef7d8e17d0" alt="Chicken Burger">
+      <h3>Chicken Burger</h3>
+      <p>Grilled chicken, lettuce, tomato & mayo – £7.99</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600891963921-dce90e2d5b48" alt="Family Meal">
+      <h3>Family Meal</h3>
+      <p>2 buckets + sides + drinks – £29.99</p>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>Customer Reviews</h2>
+  <div class="testimonials">
+    <div class="testimonial">
+      <p>"Best chicken in Bexhill! Highly recommended."</p>
+      <h4>- Sarah K.</h4>
+    </div>
+    <div class="testimonial">
+      <p>"Fast service, tasty food. My kids love it!"</p>
+      <h4>- Liam P.</h4>
+    </div>
+    <div class="testimonial">
+      <p>"Crispy, juicy, and affordable. Will order again."</p>
+      <h4>- Emma T.</h4>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form class="contact-form" action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 Wow Chicken Bexhill. All rights reserved.</p>
+</footer>
+
+<script>
+  // Hero slider JS
+  let slides = document.querySelectorAll('.hero-slide');
+  let currentSlide = 0;
+  setInterval(() => {
+    slides[currentSlide].classList.add('hidden');
+    currentSlide = (currentSlide+1)%slides.length;
+    slides[currentSlide].classList.remove('hidden');
+  },5000);
+</script>
+
+</body>
+</html>
